@@ -1,0 +1,9 @@
+Wikisource logo (no text variant)
+Nicholas Moreau, source Rei-artur
+https://commons.wikimedia.org/wiki/File:Wikisource-logo.svg
+CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+Rendered as PNG on a white background for the mobile directory.
+The adapted logo is distributed under the same license.
+
+Other site logos identify their respective websites. Source listings are in
+prototypes/pages/book-navigator/logos/README.md and logos/official/README.md.
